@@ -3,178 +3,269 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Hitesh Kalwani — Growth, Marketing & Operations</title>
-<meta name="description" content="Portfolio of Hitesh Kalwani — founder, growth marketer and business operator.">
-<meta property="og:title" content="Hitesh Kalwani">
-<meta property="og:description" content="I build. I market. I operate.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2716%27 fill=%27%237c5cff%27/%3E%3Ctext x=%2732%27 y=%2744%27 font-size=%2732%27 font-weight=%27800%27 text-anchor=%27middle%27 fill=%27white%27 font-family=%27Arial%27%3EHK%3C/text%3E%3C/svg%3E">
-<meta name="theme-color" content="#07070d">
+<title>Hitesh Kalwani — Performance Marketing with a Founder’s Mindset</title>
+<meta name="description" content="Hitesh Kalwani — performance marketer with a founder’s mindset. Customer acquisition, growth strategy and business execution across agencies, startups and enterprise accounts.">
+<meta property="og:title" content="Hitesh Kalwani — I build. I market. I scale.">
+<meta property="og:description" content="Performance marketing with a founder’s mindset.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2716%27 fill=%27%230866FF%27/%3E%3Ctext x=%2732%27 y=%2744%27 font-size=%2732%27 font-weight=%27800%27 text-anchor=%27middle%27 fill=%27white%27 font-family=%27Arial%27%3EHK%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#060a14">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#07070d;--fg:#f4f3ff;--mute:#a4a2c0;
-  --a:#7c5cff;--b:#00e0c6;--c:#ff5c8a;
-  --glass:rgba(255,255,255,.07);--glass-b:rgba(255,255,255,.18);
-  --pad:clamp(16px,5vw,80px);--r:28px;
-  --font:"Inter","SF Pro Display",system-ui,-apple-system,"Segoe UI",sans-serif;
+  /* Meta + Google Ads inspired palette */
+  --meta:#0866FF;--meta2:#0081FB;--gblue:#4285F4;--gyellow:#FBBC04;--ggreen:#34A853;--gred:#EA4335;
+  --bg:#060a14;--fg:#f3f6ff;--mute:#9fa9c4;
+  --glass:rgba(255,255,255,.065);--glass-b:rgba(255,255,255,.17);
+  --pad:clamp(16px,5vw,80px);--r:26px;
+  --font:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --disp:"Space Grotesk","Inter",system-ui,sans-serif;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{background:var(--bg);color:var(--fg);font:16px/1.6 var(--font);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body{background:var(--bg);color:var(--fg);font:16px/1.65 var(--font);-webkit-font-smoothing:antialiased;overflow-x:hidden}
 a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 img{max-width:100%;display:block}
+.grid>*,.wrap>*{min-width:0}
 
-/* ---------- Parallax background ---------- */
-.bg{position:fixed;inset:0;z-index:-1;overflow:hidden;background:
-  radial-gradient(120% 80% at 50% 0%,#14102b 0%,var(--bg) 60%)}
-.blob{position:absolute;border-radius:50%;filter:blur(70px);opacity:.55;will-change:transform}
-.blob.b1{width:52vmax;height:52vmax;left:-14vmax;top:-10vmax;background:var(--a)}
-.blob.b2{width:44vmax;height:44vmax;right:-12vmax;top:22vh;background:var(--b);opacity:.35}
-.blob.b3{width:40vmax;height:40vmax;left:20vw;bottom:-18vmax;background:var(--c);opacity:.35}
-.grain{position:absolute;inset:0;opacity:.07;mix-blend-mode:overlay;
-  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+/* ---------- background ---------- */
+.bg{position:fixed;inset:0;z-index:-1;overflow:hidden;background:radial-gradient(120% 80% at 50% 0%,#0d1730 0%,var(--bg) 62%)}
+.blob{position:absolute;border-radius:50%;filter:blur(80px);will-change:transform}
+.b1{width:54vmax;height:54vmax;left:-16vmax;top:-12vmax;background:var(--meta);opacity:.5}
+.b2{width:40vmax;height:40vmax;right:-12vmax;top:18vh;background:var(--gyellow);opacity:.2}
+.b3{width:44vmax;height:44vmax;left:18vw;bottom:-20vmax;background:var(--ggreen);opacity:.26}
+.b4{width:26vmax;height:26vmax;right:12vw;bottom:8vh;background:var(--gred);opacity:.16}
+.grain{position:absolute;inset:0;opacity:.06;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
 .shapes{position:fixed;inset:0;z-index:-1;pointer-events:none}
-.shape{position:absolute;will-change:transform;border:1px solid var(--glass-b);background:linear-gradient(135deg,rgba(255,255,255,.14),rgba(255,255,255,.02));
-  backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
-.s1{width:clamp(70px,12vw,170px);aspect-ratio:1;border-radius:50%;left:8%;top:18%}
-.s2{width:clamp(60px,9vw,130px);aspect-ratio:1;border-radius:30%;right:10%;top:12%;transform:rotate(20deg)}
-.s3{width:clamp(90px,14vw,210px);aspect-ratio:1.6;border-radius:999px;right:6%;bottom:14%}
-.s4{width:clamp(40px,6vw,90px);aspect-ratio:1;border-radius:50%;left:14%;bottom:20%}
+.shape{position:absolute;will-change:transform;border:1px solid var(--glass-b);background:linear-gradient(135deg,rgba(255,255,255,.14),rgba(255,255,255,.02));backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.s1{width:clamp(70px,12vw,170px);aspect-ratio:1;border-radius:50%;left:6%;top:18%}
+.s2{width:clamp(60px,9vw,130px);aspect-ratio:1;border-radius:30%;right:8%;top:12%}
+.s3{width:clamp(90px,14vw,210px);aspect-ratio:1.6;border-radius:999px;right:5%;bottom:14%}
+.s4{width:clamp(40px,6vw,90px);aspect-ratio:1;border-radius:50%;left:12%;bottom:20%}
 
-/* ---------- Glass ---------- */
-.glass{background:var(--glass);border:1px solid var(--glass-b);border-radius:var(--r);
-  backdrop-filter:blur(22px) saturate(160%);-webkit-backdrop-filter:blur(22px) saturate(160%);
-  box-shadow:0 20px 60px -20px rgba(0,0,0,.6),inset 0 1px 0 rgba(255,255,255,.22);position:relative;overflow:hidden}
-.glass::before{content:"";position:absolute;inset:0;pointer-events:none;border-radius:inherit;
-  background:radial-gradient(500px circle at var(--mx,50%) var(--my,0%),rgba(255,255,255,.16),transparent 45%);opacity:0;transition:opacity .3s}
+/* ---------- glass ---------- */
+.glass{background:var(--glass);border:1px solid var(--glass-b);border-radius:var(--r);backdrop-filter:blur(22px) saturate(160%);-webkit-backdrop-filter:blur(22px) saturate(160%);box-shadow:0 20px 60px -24px rgba(0,0,0,.7),inset 0 1px 0 rgba(255,255,255,.22);position:relative;overflow:hidden}
+.glass::before{content:"";position:absolute;inset:0;pointer-events:none;border-radius:inherit;background:radial-gradient(480px circle at var(--mx,50%) var(--my,0%),rgba(255,255,255,.15),transparent 45%);opacity:0;transition:opacity .3s}
 .glass:hover::before{opacity:1}
+.grad{background:linear-gradient(105deg,var(--meta2),var(--gblue) 32%,var(--ggreen) 62%,var(--gyellow));-webkit-background-clip:text;background-clip:text;color:transparent}
 
-/* ---------- Floating nav ---------- */
-.nav{position:fixed;top:max(14px,env(safe-area-inset-top));left:50%;transform:translateX(-50%);z-index:50;
-  display:flex;align-items:center;gap:8px;padding:8px 10px;border-radius:999px;width:max-content;max-width:calc(100% - 24px)}
-.nav .logo{font-weight:800;padding:8px 14px;letter-spacing:-.02em}
-.nav a.l{padding:8px 14px;border-radius:999px;font-size:14px;color:var(--mute);transition:.25s}
+/* ---------- nav ---------- */
+.nav{position:fixed;top:max(14px,env(safe-area-inset-top));left:50%;transform:translateX(-50%);z-index:50;display:flex;align-items:center;gap:6px;padding:8px 10px;border-radius:999px;width:max-content;max-width:calc(100% - 24px)}
+.nav .logo{font:700 17px var(--disp);padding:8px 14px}
+.nav a.l{padding:8px 13px;border-radius:999px;font-size:14px;color:var(--mute);transition:.25s}
 .nav a.l:hover,.nav a.l.on{background:rgba(255,255,255,.12);color:#fff}
-.nav .cta{background:linear-gradient(120deg,var(--a),var(--b));color:#000;font-weight:700;padding:9px 16px;border-radius:999px;font-size:14px}
-.progress{position:fixed;top:0;left:0;height:3px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,var(--a),var(--b),var(--c));z-index:60}
+.cta-sm{background:linear-gradient(120deg,var(--meta),var(--gblue));color:#fff;font-weight:600;padding:9px 16px;border-radius:999px;font-size:14px;white-space:nowrap}
+.burger{display:none;width:40px;height:40px;border-radius:50%;place-items:center;font-size:18px}
+.mnav{position:fixed;top:78px;left:12px;right:12px;z-index:49;padding:12px;display:none;flex-direction:column}
+.mnav.open{display:flex}
+.mnav a{padding:14px 16px;border-radius:16px}
+.mnav a:hover{background:rgba(255,255,255,.1)}
+.progress{position:fixed;top:0;left:0;height:3px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,var(--meta),var(--gblue),var(--ggreen),var(--gyellow),var(--gred));z-index:60}
 
-/* ---------- Layout ---------- */
-section,.hero{position:relative;padding:clamp(80px,12vw,160px) var(--pad)}
+/* ---------- layout ---------- */
+section,.hero{position:relative;padding:clamp(72px,11vw,150px) var(--pad)}
 .wrap{max-width:1240px;margin:0 auto}
-.eyebrow{display:inline-flex;gap:10px;align-items:center;font:600 12px/1 ui-monospace,Menlo,monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--b);padding:9px 16px;border-radius:999px;margin-bottom:28px}
-h2{font-size:clamp(32px,5.4vw,76px);line-height:1.02;letter-spacing:-.035em;margin-bottom:clamp(32px,5vw,64px);max-width:16ch}
-.grad{background:linear-gradient(110deg,var(--a),var(--b) 55%,var(--c));-webkit-background-clip:text;background-clip:text;color:transparent}
+.eyebrow{display:inline-flex;gap:10px;align-items:center;font:600 12px/1 ui-monospace,Menlo,monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--gyellow);padding:9px 16px;border-radius:999px;margin-bottom:24px}
+h2{font:700 clamp(30px,5vw,68px)/1.04 var(--disp);letter-spacing:-.03em;margin-bottom:22px;max-width:20ch}
+h3{font:700 clamp(19px,1.9vw,25px)/1.2 var(--disp);letter-spacing:-.015em}
+.lead{color:#d3daf0;font-size:clamp(16px,1.5vw,19px);max-width:62ch}
+.sh{margin-bottom:clamp(32px,5vw,60px)}
+.sh .lead{margin-top:8px}
+.tag{font:600 11px ui-monospace,Menlo,monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+.chip{display:inline-flex;align-items:center;padding:8px 16px;border-radius:999px;font-size:13px;color:#dfe6ff;border:1px solid var(--glass-b);background:rgba(255,255,255,.06)}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.ph{color:var(--mute);font-style:italic}
+.btn{display:inline-flex;gap:10px;align-items:center;padding:15px 26px;border-radius:999px;font-weight:600;transition:transform .3s,box-shadow .3s}
+.btn.p{background:linear-gradient(120deg,var(--meta),var(--gblue));color:#fff;box-shadow:0 12px 40px -12px var(--meta)}
+.btn.s{border:1px solid var(--glass-b);background:var(--glass)}
+.btn:hover{transform:translateY(-3px) scale(1.03)}
+.grid{display:grid;gap:clamp(14px,2vw,24px)}
+.g4{grid-template-columns:repeat(4,1fr)}.g3{grid-template-columns:repeat(3,1fr)}.g2{grid-template-columns:repeat(2,1fr)}
+.eq{grid-auto-rows:1fr}
+.card{padding:28px;display:flex;flex-direction:column;gap:12px;height:100%}
+.card p{color:var(--mute);font-size:15px}
+.ico{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;font:700 18px var(--disp);color:#fff;background:linear-gradient(135deg,var(--meta),var(--gblue))}
+.ico.y{background:linear-gradient(135deg,var(--gyellow),#ffd24d);color:#1a1300}
+.ico.g{background:linear-gradient(135deg,var(--ggreen),#5fd07a);color:#04180a}
+.ico.r{background:linear-gradient(135deg,var(--gred),#ff7a6b)}
 
-/* ---------- Hero ---------- */
-.hero{min-height:100svh;display:flex;align-items:center;padding-top:120px}
-.hero h1{font-size:clamp(48px,11.5vw,184px);line-height:.9;letter-spacing:-.05em;font-weight:800;text-transform:uppercase}
+/* image frames: fixed ratio, cover, never resize the card */
+.media{position:relative;width:100%;overflow:hidden;border-radius:calc(var(--r) - 8px);background:linear-gradient(135deg,#10203f,#0a1226);aspect-ratio:var(--ar,4/5);isolation:isolate}
+.media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:var(--op,center);transform:scale(1.08);will-change:transform}
+
+/* ---------- hero ---------- */
+.hero{min-height:100svh;display:flex;align-items:center;padding-top:130px}
+.hero-grid{display:grid;grid-template-columns:1.35fr .8fr;gap:clamp(24px,4vw,64px);align-items:center;width:100%}
+.hero h1{font:700 clamp(46px,9.4vw,150px)/.9 var(--disp);letter-spacing:-.05em;text-transform:uppercase;margin-bottom:24px}
 .hero h1 .ln{display:block;will-change:transform}
-.hero h1 .ln:nth-child(2){padding-left:clamp(0px,8vw,140px)}
-.hero h1 .ln:nth-child(3){padding-left:clamp(0px,16vw,280px)}
-.hero-meta{display:grid;grid-template-columns:1.3fr 1fr;gap:24px;margin-top:clamp(32px,5vw,64px);align-items:stretch}
-.hero-card{padding:28px}
-.tag{font:600 12px ui-monospace,Menlo,monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);margin-bottom:12px}
-.lead{color:#d6d4ee;font-size:clamp(16px,1.6vw,20px);max-width:52ch}
-.btn{display:inline-flex;gap:10px;align-items:center;margin-top:24px;padding:15px 26px;border-radius:999px;font-weight:700;
-  background:linear-gradient(120deg,var(--a),var(--b));color:#06060c;transition:transform .3s,box-shadow .3s;box-shadow:0 10px 40px -10px var(--a)}
-.btn:hover{transform:translateY(-3px) scale(1.03);box-shadow:0 18px 50px -10px var(--b)}
-.scroll-hint{position:absolute;left:50%;bottom:24px;transform:translateX(-50%);font-size:12px;color:var(--mute);letter-spacing:.2em;text-transform:uppercase}
-.scroll-hint::after{content:"";display:block;width:1px;height:36px;margin:10px auto 0;background:linear-gradient(var(--b),transparent);animation:drip 1.8s infinite}
+.hero h1 .ln:nth-child(2){padding-left:clamp(0px,6vw,100px)}
+.hero h1 .ln:nth-child(3){padding-left:clamp(0px,12vw,200px)}
+.sub{font:600 clamp(20px,2.6vw,34px)/1.2 var(--disp);margin-bottom:20px}
+.hero .lead{margin-bottom:10px}
+.hero .chips{margin:26px 0 30px}
+.hero-ctas{display:flex;gap:14px;flex-wrap:wrap}
+.hero-photo{padding:12px;width:min(100%,420px);justify-self:end}
+.badge{position:absolute;left:24px;right:24px;bottom:24px;padding:14px 18px;border-radius:18px;display:flex;justify-content:space-between;gap:10px;align-items:center;z-index:3}
+.badge b{font:700 18px var(--disp)}
+.dot{width:10px;height:10px;border-radius:50%;background:var(--ggreen);box-shadow:0 0 12px var(--ggreen)}
+.scroll-hint{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);font-size:11px;color:var(--mute);letter-spacing:.2em;text-transform:uppercase;text-align:center}
+.scroll-hint::after{content:"";display:block;width:1px;height:34px;margin:10px auto 0;background:linear-gradient(var(--gblue),transparent);animation:drip 1.8s infinite}
 @keyframes drip{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
 
-/* ---------- Floating cards ---------- */
-.float{animation:float 7s ease-in-out infinite;animation-delay:var(--d,0s)}
-@keyframes float{0%,100%{translate:0 0}50%{translate:0 -14px}}
-.tilt{transform-style:preserve-3d;transition:transform .15s ease-out;will-change:transform}
-
-.grid{display:grid;gap:clamp(14px,2vw,24px)}
-.g4{grid-template-columns:repeat(4,1fr)}
-.g3{grid-template-columns:repeat(3,1fr)}
-.g2{grid-template-columns:repeat(2,1fr)}
-.card{padding:28px;min-height:210px;display:flex;flex-direction:column;justify-content:space-between}
-.card h3{font-size:clamp(20px,2vw,26px);letter-spacing:-.02em;margin:10px 0 8px}
-.card p{color:var(--mute);font-size:15px}
-.ico{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;font-size:20px;background:linear-gradient(135deg,var(--a),var(--b));color:#000}
-.about-wrap{display:grid;grid-template-columns:.8fr 1.4fr;gap:clamp(20px,4vw,56px);align-items:center}
-.portrait{aspect-ratio:4/5;display:grid;place-items:center;color:var(--mute);font-size:13px;text-align:center;padding:20px;
-  background:linear-gradient(160deg,rgba(124,92,255,.25),rgba(0,224,198,.12))}
-
-/* experience */
-.exp{display:grid;grid-template-columns:56px 1.3fr 1fr 64px auto;gap:16px;align-items:center;padding:22px 28px;margin-bottom:12px;transition:transform .35s,border-color .35s}
-.exp:hover{transform:translateX(10px) scale(1.01);border-color:rgba(0,224,198,.6)}
-.exp b{font-size:clamp(20px,3vw,34px);letter-spacing:-.02em}
-.exp small{font:600 12px ui-monospace,monospace;color:var(--b)}
-.exp i{font-style:normal;color:var(--mute);font-size:14px}
-.exp .arr{opacity:.4;transition:.3s}.exp:hover .arr{opacity:1;transform:translateX(6px)}
-
-.exp .th{width:64px;height:64px;object-fit:cover;border-radius:16px;border:1px solid var(--glass-b);transition:transform .4s}
-.exp:hover .th{transform:scale(1.25) rotate(-4deg)}
-.v-img{overflow:hidden}.v-img img{width:100%;height:100%;object-fit:cover;transform:scale(1.04)}
-.portrait img{object-position:center 30%}
-/* gallery */
-.gal{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:8px var(--pad) 28px;margin:0 calc(var(--pad) * -1);scrollbar-width:none}
-.gal::-webkit-scrollbar{display:none}
-.shot{flex:0 0 clamp(240px,30vw,380px);min-width:0;scroll-snap-align:center;padding:12px}
-.shot img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:18px}
-.shot p{padding:12px 6px 4px;font-size:14px;color:var(--mute)}
-.gnav{display:flex;gap:10px;margin-bottom:20px}
-.gnav button{width:48px;height:48px;border-radius:50%;border:1px solid var(--glass-b);background:var(--glass);color:#fff;font-size:18px;cursor:pointer;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
-/* impact */
-.metric{font-size:clamp(40px,5.5vw,76px);font-weight:800;letter-spacing:-.05em;line-height:1}
-.note{margin-top:18px;color:var(--mute);font-size:13px}
-
-/* ventures */
-.v-img{aspect-ratio:16/10;border-radius:20px;margin-bottom:22px;display:grid;place-items:center;color:var(--mute);font-size:13px;
-  background:linear-gradient(135deg,rgba(255,92,138,.25),rgba(124,92,255,.2))}
-.venture{padding:24px}
-.venture h3{font-size:clamp(26px,3vw,40px);letter-spacing:-.03em}
-
-/* marquee + chips */
-.marquee{overflow:hidden;margin:0 calc(var(--pad) * -1);padding:12px 0;mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
-.track{display:flex;gap:14px;width:max-content;animation:slide 32s linear infinite}
+/* proof marquee */
+.proof{padding:28px 0;overflow:hidden}
+.marquee{overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
+.track{display:flex;gap:14px;width:max-content;animation:slide 40s linear infinite}
 .marquee:hover .track{animation-play-state:paused}
-.chip{padding:14px 26px;border-radius:999px;font-size:clamp(15px,1.6vw,20px);white-space:nowrap}
+.pill{padding:13px 26px;border-radius:999px;font:600 clamp(14px,1.5vw,18px) var(--disp);white-space:nowrap}
 @keyframes slide{to{transform:translateX(-50%)}}
 
-/* contact */
-.contact{padding:clamp(32px,6vw,80px);text-align:center}
-.contact h2{margin-inline:auto}
-.big{font-size:clamp(30px,6vw,84px);font-weight:800;letter-spacing:-.04em;line-height:1.02;margin:16px 0 28px}
+/* floating + tilt */
+.float{animation:float 8s ease-in-out infinite;animation-delay:var(--d,0s)}
+@keyframes float{0%,100%{translate:0 0}50%{translate:0 -12px}}
+.tilt{transition:transform .18s ease-out;will-change:transform}
+
+/* ---------- about ---------- */
+.journey{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin:34px 0 40px;position:relative}
+.step{padding:22px 18px;display:flex;flex-direction:column;gap:10px;height:100%}
+.step .n{font:700 13px ui-monospace,monospace;color:var(--gyellow)}
+.step p{font:600 15px/1.35 var(--disp)}
+.loop{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:40px}
+.loop .glass{padding:24px;text-align:center}
+.loop b{display:block;font:700 clamp(20px,2.4vw,32px) var(--disp)}
+.flow{margin-top:18px;color:var(--mute);font-size:14px;text-align:center}
+
+/* ---------- experience accordion ---------- */
+.acc{padding:0;margin-bottom:14px;transition:border-color .4s,box-shadow .4s}
+.acc.open{border-color:rgba(66,133,244,.65);box-shadow:0 30px 80px -30px rgba(8,102,255,.55),inset 0 1px 0 rgba(255,255,255,.25)}
+.acc-h{width:100%;display:grid;grid-template-columns:48px 64px 1.2fr 1fr 44px;gap:18px;align-items:center;padding:18px 24px;text-align:left}
+.acc-h .no{font:700 13px ui-monospace,monospace;color:var(--gyellow)}
+.th{width:64px;height:64px;border-radius:16px;overflow:hidden;position:relative;background:linear-gradient(135deg,var(--meta),var(--ggreen));display:grid;place-items:center;font:700 24px var(--disp);color:#fff}
+.th img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.acc-h b{display:block;font:700 clamp(20px,2.8vw,34px)/1.1 var(--disp);letter-spacing:-.02em}
+.acc-h small{color:var(--mute);font-size:14px}
+.acc-h .ft{color:var(--mute);font-size:14px}
+.chev{width:44px;height:44px;border-radius:50%;border:1px solid var(--glass-b);display:grid;place-items:center;transition:transform .5s cubic-bezier(.2,.8,.2,1),background .3s}
+.acc.open .chev{transform:rotate(180deg);background:var(--meta)}
+.acc-p{display:grid;grid-template-rows:0fr;transition:grid-template-rows .7s cubic-bezier(.2,.8,.2,1)}
+.acc.open .acc-p{grid-template-rows:1fr}
+.acc-in{min-height:0;overflow:hidden}
+.acc-body{padding:4px 24px 28px}
+.meta-row{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:20px}
+.story{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;position:relative}
+.story::before{content:"";position:absolute;left:6%;right:6%;top:26px;height:2px;background:linear-gradient(90deg,var(--meta),var(--gblue),var(--ggreen),var(--gyellow));transform:scaleX(0);transform-origin:left;transition:transform 1.2s .3s cubic-bezier(.2,.8,.2,1);opacity:.6}
+.acc.open .story::before{transform:scaleX(1)}
+.sc{padding:22px;border-radius:22px;border:1px solid var(--glass-b);background:rgba(255,255,255,.055);position:relative;display:flex;flex-direction:column;gap:8px;opacity:0;transform:translateY(34px) scale(.95) rotate(-1deg);filter:blur(8px);transition:opacity .7s,transform .8s cubic-bezier(.2,.8,.2,1),filter .7s}
+.acc.open .sc{opacity:1;transform:none;filter:none;transition-delay:calc(.25s + var(--i) * .14s)}
+.sc .k{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font:700 13px ui-monospace,monospace;background:var(--bg);border:2px solid var(--gblue);color:#fff;position:relative;z-index:2}
+.sc:nth-child(2) .k{border-color:var(--ggreen)}.sc:nth-child(3) .k{border-color:var(--gyellow)}.sc:nth-child(4) .k{border-color:var(--gred)}
+.sc h4{font:700 17px var(--disp)}
+.sc p{font-size:14.5px;color:#cdd5ee}
+.sc a{margin-top:auto;font-weight:600;color:var(--gyellow)}
+
+/* ---------- case study ---------- */
+.case{display:grid;grid-template-columns:.9fr 1.4fr;gap:clamp(18px,3vw,40px);align-items:start}
+.case-side{position:sticky;top:110px;padding:30px}
+.case-side h3{font-size:clamp(24px,3vw,38px);margin:12px 0 14px}
+.case-steps{display:grid;gap:14px}
+.cs{padding:24px 26px;display:grid;grid-template-columns:44px 1fr;gap:16px}
+.cs .n{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;font:700 14px ui-monospace,monospace;background:linear-gradient(135deg,var(--meta),var(--gblue))}
+.cs:nth-child(2) .n{background:linear-gradient(135deg,var(--gred),#ff7a6b)}
+.cs:nth-child(3) .n{background:linear-gradient(135deg,var(--gyellow),#ffd24d);color:#1a1300}
+.cs:nth-child(4) .n{background:linear-gradient(135deg,var(--ggreen),#5fd07a);color:#04180a}
+.cs:nth-child(5) .n{background:linear-gradient(135deg,var(--meta2),var(--ggreen))}
+.cs h4{font:700 18px var(--disp);margin-bottom:4px}
+.cs p{color:#cdd5ee;font-size:15px}
+.more{margin-top:clamp(28px,4vw,48px)}
+.soon{padding:22px;display:flex;flex-direction:column;gap:8px;height:100%}
+.soon h3{font-size:20px}
+
+/* ---------- impact ---------- */
+.metric{font:700 clamp(40px,5.2vw,72px)/1 var(--disp);letter-spacing:-.04em}
+.metric-card{transition:transform .3s}
+.metric-card .go{margin-top:auto;font-size:13px;font-weight:600;color:var(--gyellow)}
+.note{margin-top:18px;color:var(--mute);font-size:13px;max-width:70ch}
+
+/* ---------- capabilities ---------- */
+.cap h3{margin-top:6px}
+.cap .chips{margin-top:auto}
+.cap .chip{padding:6px 12px;font-size:12px}
+
+/* ---------- ventures ---------- */
+.venture{padding:clamp(16px,2vw,26px);margin-bottom:clamp(16px,2vw,26px);display:grid;grid-template-columns:.8fr 1.3fr;gap:clamp(16px,2.5vw,36px);align-items:stretch}
+.venture-l{display:flex;flex-direction:column;gap:14px}
+.venture h3{font-size:clamp(26px,3.2vw,44px)}
+.vstages{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;grid-auto-rows:1fr}
+.vs{padding:20px;border-radius:20px;border:1px solid var(--glass-b);background:rgba(255,255,255,.05);display:flex;flex-direction:column;gap:6px}
+.vs .tag{color:var(--gyellow)}
+.vs p{font-size:14.5px;color:#cdd5ee}
+.vs.big{grid-column:1/-1}
+
+/* ---------- industries ---------- */
+.ind .tag{color:var(--ggreen)}
+.ind .link{margin-top:auto;font-size:13px;font-weight:600;color:var(--gyellow)}
+
+/* ---------- gallery ---------- */
+.gal{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:8px var(--pad) 28px;margin:0 calc(var(--pad) * -1);scrollbar-width:none;overscroll-behavior-x:contain}
+.gal::-webkit-scrollbar{display:none}
+.shot{flex:0 0 clamp(250px,28vw,360px);min-width:0;scroll-snap-align:center;padding:12px}
+.shot .media{--ar:4/5}
+.shot p{padding:12px 6px 4px;font-size:14px;color:var(--mute)}
+.gnav{display:flex;gap:10px;margin-top:22px}
+.gnav button{width:48px;height:48px;border-radius:50%;border:1px solid var(--glass-b);background:var(--glass);font-size:18px;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.gnav button:hover{background:rgba(255,255,255,.16)}
+
+/* ---------- contact ---------- */
+.contact{padding:clamp(30px,6vw,84px);text-align:center}
+.contact h2{margin-inline:auto;max-width:18ch}
+.contact .lead{margin:0 auto 14px}
+.big{font:700 clamp(26px,4.6vw,60px)/1.05 var(--disp);letter-spacing:-.04em;margin:20px 0 30px}
 .links{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
-.links a{padding:13px 22px;border-radius:999px;transition:.3s}
-.links a:hover{background:rgba(255,255,255,.16);transform:translateY(-3px)}
-footer{padding:32px var(--pad) 48px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;color:var(--mute);font-size:13px}
+footer{padding:30px var(--pad) 46px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;color:var(--mute);font-size:13px}
 
-/* ---------- Reveal ---------- */
-.rv{opacity:0;transform:translateY(50px) scale(.97);filter:blur(10px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1),filter .9s;transition-delay:var(--rd,0s)}
+/* ---------- reveal + scrub ---------- */
+.rv{opacity:0;transform:translateY(46px) scale(.97);filter:blur(10px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1),filter .9s;transition-delay:var(--rd,0s)}
 .rv.in{opacity:1;transform:none;filter:none}
+.scrub .w{opacity:.16;transition:opacity .25s linear;display:inline-block;white-space:pre}
 
-/* ---------- Tablet ---------- */
-@media(max-width:1024px){
+/* ---------- tablet ---------- */
+@media(max-width:1100px){
   .g4{grid-template-columns:repeat(2,1fr)}
-  .g3{grid-template-columns:repeat(2,1fr)}
-  .about-wrap{grid-template-columns:1fr}
-  .portrait{aspect-ratio:16/10;max-width:520px}
-  .hero-meta{grid-template-columns:1fr}
+  .journey{grid-template-columns:repeat(3,1fr)}
+  .story{grid-template-columns:repeat(2,1fr)}.story::before{display:none}
+  .acc-h{grid-template-columns:40px 56px 1fr 44px}.acc-h .ft{display:none}
+  .th{width:56px;height:56px}
 }
-/* ---------- Mobile ---------- */
+@media(max-width:900px){
+  .hero-grid{grid-template-columns:1fr}.hero-photo{justify-self:start;width:min(100%,380px)}
+  .g3{grid-template-columns:repeat(2,1fr)}
+  .case{grid-template-columns:1fr}.case-side{position:relative;top:0}
+  .venture{grid-template-columns:1fr}
+  .loop{grid-template-columns:repeat(2,1fr)}
+  .nav a.l{display:none}.burger{display:grid}.nav{gap:8px}
+}
+/* ---------- mobile ---------- */
 @media(max-width:640px){
   :root{--r:22px}
-  .g4,.g3,.g2{grid-template-columns:1fr}
-  .nav a.l{display:none}
-  .nav{gap:4px;justify-content:space-between;width:calc(100% - 24px)}
-  .card{min-height:0;gap:18px}
-  .exp{grid-template-columns:40px 1fr 52px auto;padding:18px}
-  .exp .th{width:52px;height:52px}
-  .exp i{grid-column:2/3;grid-row:2}
+  .g4,.g3,.g2,.vstages,.story,.loop{grid-template-columns:1fr}
+  .journey{grid-template-columns:1fr 1fr}
+  .journey .step:last-child{grid-column:1/-1}
   .hero h1 .ln:nth-child(n){padding-left:0}
+  .acc-h{grid-template-columns:36px 1fr 40px;padding:16px;gap:12px}
+  .acc-h .th{display:none}
+  .acc-body{padding:4px 14px 20px}
   .glass{backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
-  .blob{filter:blur(50px)}
+  .blob{filter:blur(56px)}
   .scroll-hint{display:none}
+  .badge{left:16px;right:16px;bottom:16px}
 }
 @media(hover:none){.glass::before{display:none}}
 @media(prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition:none!important}
-  .rv{opacity:1;transform:none;filter:none}
+  .rv,.sc{opacity:1;transform:none;filter:none}
+  .scrub .w{opacity:1}
 }
 </style>
 </head>
@@ -182,188 +273,395 @@ footer{padding:32px var(--pad) 48px;display:flex;justify-content:space-between;g
 
 <div class="progress" id="progress"></div>
 <div class="bg" aria-hidden="true">
-  <div class="blob b1" data-speed="0.12"></div>
-  <div class="blob b2" data-speed="-0.1"></div>
-  <div class="blob b3" data-speed="0.18"></div>
+  <div class="blob b1" data-speed="0.12"></div><div class="blob b2" data-speed="-0.1"></div>
+  <div class="blob b3" data-speed="0.18"></div><div class="blob b4" data-speed="-0.14"></div>
   <div class="grain"></div>
 </div>
 <div class="shapes" aria-hidden="true">
-  <div class="shape s1" data-speed="-0.25" data-rot="40"></div>
-  <div class="shape s2" data-speed="0.3" data-rot="-60"></div>
-  <div class="shape s3" data-speed="-0.15" data-rot="20"></div>
-  <div class="shape s4" data-speed="0.4" data-rot="90"></div>
+  <div class="shape s1" data-speed="-0.25" data-rot="40"></div><div class="shape s2" data-speed="0.3" data-rot="-60"></div>
+  <div class="shape s3" data-speed="-0.15" data-rot="20"></div><div class="shape s4" data-speed="0.4" data-rot="90"></div>
 </div>
 
 <nav class="nav glass" aria-label="Primary">
   <a class="logo" href="#top">HK<span class="grad">.</span></a>
-  <a class="l" href="#about">About</a>
-  <a class="l" href="#experience">Experience</a>
-  <a class="l" href="#impact">Impact</a>
-  <a class="l" href="#ventures">Ventures</a>
-  <a class="cta" href="#contact">Let’s talk</a>
+  <a class="l" href="#about">About</a><a class="l" href="#experience">Experience</a><a class="l" href="#cases">Case studies</a>
+  <a class="l" href="#impact">Impact</a><a class="l" href="#capabilities">Capabilities</a><a class="l" href="#ventures">Ventures</a>
+  <a class="cta-sm" href="#contact">Let’s connect</a>
+  <button class="burger glass" id="burger" aria-label="Menu" aria-expanded="false">☰</button>
 </nav>
+<div class="mnav glass" id="mnav">
+  <a href="#about">About</a><a href="#experience">Experience</a><a href="#cases">Case studies</a><a href="#impact">Impact</a>
+  <a href="#capabilities">Capabilities</a><a href="#ventures">Ventures</a><a href="#industries">Industries</a><a href="#beyond">Beyond the work</a><a href="#contact">Contact</a>
+</div>
 
+<!-- 01 HERO -->
 <header class="hero" id="top">
-  <div class="wrap">
-    <h1>
-      <span class="ln" data-hx="-0.08">I build.</span>
-      <span class="ln grad" data-hx="0.06">I market.</span>
-      <span class="ln" data-hx="-0.04">I operate.</span>
-    </h1>
-    <div class="hero-meta">
-      <div class="glass hero-card rv tilt float">
-        <div class="tag">Growth &amp; Business Operations · Founder mindset · India</div>
-        <p class="lead">From building my own venture to driving growth for brands, working with high-growth startups and managing enterprise marketing ecosystems.</p>
-        <a class="btn" href="#experience">Explore my journey <span>↓</span></a>
-      </div>
-      <div class="glass hero-card rv tilt float" style="--d:-3s;--rd:.15s">
-        <div class="tag">Hello, I’m</div>
-        <p class="metric grad">Hitesh<br>Kalwani.</p>
-        <p class="lead" style="margin-top:14px">And I understand what it takes to grow a business.</p>
-      </div>
+  <div class="wrap hero-grid">
+    <div>
+      <h1><span class="ln" data-hx="-0.06">I build.</span><span class="ln grad" data-hx="0.05">I market.</span><span class="ln" data-hx="-0.03">I scale.</span></h1>
+      <p class="sub rv">Performance marketing with a founder’s mindset.</p>
+      <p class="lead scrub">I work at the intersection of customer acquisition, business growth and execution.</p>
+      <p class="lead scrub">From building a business of my own to working across agencies, startups and enterprise accounts, I’ve learned that growth doesn’t happen inside an ad account alone.</p>
+      <p class="lead scrub">It happens when the right strategy, creative, distribution and business understanding come together.</p>
+      <div class="chips rv"><span class="chip">Performance Marketing</span><span class="chip">Growth Strategy</span><span class="chip">Business Execution</span><span class="chip">Entrepreneurship</span></div>
+      <div class="hero-ctas rv"><a class="btn p" href="#experience">Explore my work ↓</a><a class="btn s" href="#contact">Let’s connect</a></div>
+    </div>
+    <div class="glass hero-photo float tilt rv">
+      <div class="media" style="--ar:4/5;--op:center 30%"><img src="assets/hitesh.jpg" alt="Hitesh Kalwani" width="788" height="1400" fetchpriority="high"></div>
+      <div class="badge glass"><b>Hitesh Kalwani</b><span class="tag"><span class="dot" style="display:inline-block;margin-right:8px"></span>India</span></div>
     </div>
   </div>
   <div class="scroll-hint">Scroll</div>
 </header>
 
+<div class="proof" aria-label="Brands and industries">
+  <div class="marquee"><div class="track"><span class="glass pill">GroMo</span><span class="glass pill">Cashify</span><span class="glass pill">AdYogi</span><span class="glass pill">SingleInterface</span><span class="glass pill">Redberyl</span><span class="glass pill">NewAgeWear</span><span class="glass pill">Xads</span><span class="glass pill">E-commerce / D2C</span><span class="glass pill">Fintech / Insurance</span><span class="glass pill">Automotive</span><span class="glass pill">OOH / DOOH</span><span class="glass pill">Luxury services</span><span class="glass pill">GroMo</span><span class="glass pill">Cashify</span><span class="glass pill">AdYogi</span><span class="glass pill">SingleInterface</span><span class="glass pill">Redberyl</span><span class="glass pill">NewAgeWear</span><span class="glass pill">Xads</span><span class="glass pill">E-commerce / D2C</span><span class="glass pill">Fintech / Insurance</span><span class="glass pill">Automotive</span><span class="glass pill">OOH / DOOH</span><span class="glass pill">Luxury services</span></div></div>
+</div>
+
+<!-- 02 ABOUT -->
 <section id="about">
   <div class="wrap">
-    <span class="eyebrow glass rv">02 / About</span>
-    <h2 class="rv">[About <span class="grad">heading</span>]</h2>
-    <div class="about-wrap">
-      <div class="glass portrait rv tilt" style="padding:0"><img src="assets/hitesh.jpg" alt="Hitesh Kalwani" style="width:100%;height:100%;object-fit:cover" onerror="this.replaceWith(Object.assign(document.createElement('span'),{innerHTML:'Add your photo as<br>assets/hitesh.jpg'}))"></div>
-      <div class="grid g2">
-        <div class="glass card rv tilt float"><div class="ico">◆</div><div><h3>Founder</h3><p>[One-line description]</p></div></div>
-        <div class="glass card rv tilt float" style="--d:-1.5s;--rd:.1s"><div class="ico">↗</div><div><h3>Growth Marketer</h3><p>[One-line description]</p></div></div>
-        <div class="glass card rv tilt float" style="--d:-3s;--rd:.2s"><div class="ico">⚙</div><div><h3>Business Operator</h3><p>[One-line description]</p></div></div>
-        <div class="glass card rv tilt float" style="--d:-4.5s;--rd:.3s"><div class="ico">✦</div><div><h3>Startup Builder</h3><p>[One-line description]</p></div></div>
-      </div>
+    <div class="sh">
+      <span class="eyebrow glass rv">02 / About</span>
+      <h2 class="rv" data-par="0.04">I’ve experienced growth from <span class="grad">both sides of the table.</span></h2>
+      <p class="lead scrub">My understanding of marketing started with building a business, not just studying campaigns.</p>
+      <p class="lead scrub">Running NewAgeWear exposed me to the realities behind every sale: product decisions, customer behaviour, pricing, distribution, operations and revenue.</p>
+      <p class="lead scrub">That experience changed how I look at marketing. I began seeing customer acquisition as one part of a much larger business system.</p>
+      <p class="lead scrub">Since then, I’ve worked across performance marketing agencies, fintech, marketplaces and enterprise marketing environments. I’ve been involved in campaign execution, creative experimentation, lead generation, client coordination and growth operations.</p>
+      <p class="lead scrub">Today, I approach performance marketing with one question in mind: <b>How does this activity contribute to the growth of the business?</b></p>
     </div>
+
+    <div class="journey">
+      <div class="glass step rv" style="--rd:0s"><span class="n">01</span><p>Built a business</p></div>
+      <div class="glass step rv" style="--rd:.08s"><span class="n">02</span><p>Understood customers and revenue</p></div>
+      <div class="glass step rv" style="--rd:.16s"><span class="n">03</span><p>Learned acquisition</p></div>
+      <div class="glass step rv" style="--rd:.24s"><span class="n">04</span><p>Worked with brands and enterprises</p></div>
+      <div class="glass step rv" style="--rd:.32s"><span class="n">05</span><p>Developed a broader growth mindset</p></div>
+    </div>
+
+    <div class="grid g4 eq">
+      <div class="glass card rv tilt"><div class="ico">F</div><h3>Founder</h3><p>Understands ownership, sales and revenue.</p></div>
+      <div class="glass card rv tilt" style="--rd:.08s"><div class="ico y">M</div><h3>Marketer</h3><p>Understands acquisition, paid media and optimization.</p></div>
+      <div class="glass card rv tilt" style="--rd:.16s"><div class="ico g">O</div><h3>Operator</h3><p>Understands execution, coordination and delivery.</p></div>
+      <div class="glass card rv tilt" style="--rd:.24s"><div class="ico r">B</div><h3>Builder</h3><p>Comfortable testing ideas and validating opportunities.</p></div>
+    </div>
+
+    <h2 class="rv" style="margin-top:clamp(48px,7vw,96px)" data-par="0.04">I understand growth <span class="grad">beyond the ad account.</span></h2>
+    <div class="loop">
+      <div class="glass rv"><b class="grad">Understand</b></div>
+      <div class="glass rv" style="--rd:.1s"><b class="grad">Identify</b></div>
+      <div class="glass rv" style="--rd:.2s"><b class="grad">Execute</b></div>
+      <div class="glass rv" style="--rd:.3s"><b class="grad">Scale</b></div>
+    </div>
+    <p class="flow rv">Understand the business → identify the growth opportunity → execute and experiment → measure business impact → optimize and scale.</p>
   </div>
 </section>
 
+<!-- 03 EXPERIENCE -->
 <section id="experience">
   <div class="wrap">
-    <span class="eyebrow glass rv">03 / Experience</span>
-    <h2 class="rv">[Experience <span class="grad">heading</span>]</h2>
-    <div>
-      <a class="glass exp rv" href="#"><small>01</small><b>NewAgeWear</b><i>[Role]</i><img class="th" src="assets/newagewear2.jpg" alt="" loading="lazy"><span class="arr">→</span></a>
-      <a class="glass exp rv" href="#"><small>02</small><b>Adyogi</b><i>[Role]</i><span></span><span class="arr">→</span></a>
-      <a class="glass exp rv" href="#"><small>03</small><b>GroMo</b><i>[Role]</i><img class="th" src="assets/gromo.jpg" alt="" loading="lazy"><span class="arr">→</span></a>
-      <a class="glass exp rv" href="#"><small>04</small><b>Cashify</b><i>[Role]</i><span></span><span class="arr">→</span></a>
-      <a class="glass exp rv" href="#"><small>05</small><b>SingleInterface</b><i>[Role]</i><img class="th" src="assets/singleinterface.jpg" alt="" loading="lazy"><span class="arr">→</span></a>
-      <a class="glass exp rv" href="#"><small>06</small><b>Xads</b><i>[Role]</i><img class="th" src="assets/xads.jpg" alt="" loading="lazy"><span class="arr">→</span></a>
-      <a class="glass exp rv" href="#"><small>07</small><b>Redberyl</b><i>[Role]</i><img class="th" src="assets/redberyl.jpg" alt="" loading="lazy"><span class="arr">→</span></a>
+    <div class="sh">
+      <span class="eyebrow glass rv">03 / Experience</span>
+      <h2 class="rv" data-par="0.04">Every role, <span class="grad">a different story.</span></h2>
+      <p class="lead scrub">Open any company to read the short story behind it: the challenge, what I worked on and the impact.</p>
+    </div>
+    <div id="accs"><div class="glass acc rv" style="--rd:.04s">
+<button class="acc-h" aria-expanded="false" aria-controls="p1">
+ <span class="no">01</span><span class="th">A</span>
+ <span><b>AdYogi</b><small class="ph">[Designation]</small></span>
+ <span class="ft">E-commerce performance campaigns</span><span class="chev">⌄</span>
+</button>
+<div class="acc-p" id="p1"><div class="acc-in"><div class="acc-body">
+ <div class="meta-row"><span class="chip">[Joining date] — [End date]</span><span class="chip ph">[Duration]</span><span class="chip">STAR + Before–After</span></div>
+ <div class="story">
+  <div class="sc" style="--i:0"><span class="k">01</span><h4>The challenge</h4><p>Established e-commerce brands needed paid campaigns that stayed efficient as budgets and creatives scaled.</p></div>
+  <div class="sc" style="--i:1"><span class="k">02</span><h4>What I worked on</h4><p>Managed performance campaigns for e-commerce brands: campaign optimization, creative testing and improving ROAS.</p></div>
+  <div class="sc" style="--i:2"><span class="k">03</span><h4>The impact</h4><p class="ph">Add two or three quantified results with the period and attribution once verified.</p></div>
+  <div class="sc" style="--i:3"><span class="k">04</span><h4>Go deeper</h4><p>See how this work is framed from context to outcome.</p><a href="#cases">Explore case study →</a></div>
+ </div></div></div></div></div>
+<div class="glass acc rv" style="--rd:.04s">
+<button class="acc-h" aria-expanded="false" aria-controls="p2">
+ <span class="no">02</span><span class="th"><img src="assets/gromo.jpg" alt="" loading="lazy" width="120" height="120"></span>
+ <span><b>GroMo</b><small class="ph">[Designation]</small></span>
+ <span class="ft">Fintech and insurance acquisition</span><span class="chev">⌄</span>
+</button>
+<div class="acc-p" id="p2"><div class="acc-in"><div class="acc-body">
+ <div class="meta-row"><span class="chip">[Joining date] — [End date]</span><span class="chip ph">[Duration]</span><span class="chip">STAR + Funnel narrative</span></div>
+ <div class="story">
+  <div class="sc" style="--i:0"><span class="k">01</span><h4>The challenge</h4><p>Acquiring and qualifying customers in a trust-sensitive fintech and insurance ecosystem.</p></div>
+  <div class="sc" style="--i:1"><span class="k">02</span><h4>What I worked on</h4><p>Ran regional campaigns and lead generation across Meta and Google, and supported WhatsApp-led acquisition funnels.</p></div>
+  <div class="sc" style="--i:2"><span class="k">03</span><h4>The impact</h4><p class="ph">Add two or three quantified results with the period and attribution once verified.</p></div>
+  <div class="sc" style="--i:3"><span class="k">04</span><h4>Go deeper</h4><p>See how this work is framed from context to outcome.</p><a href="#cases">Explore case study →</a></div>
+ </div></div></div></div></div>
+<div class="glass acc rv" style="--rd:.04s">
+<button class="acc-h" aria-expanded="false" aria-controls="p3">
+ <span class="no">03</span><span class="th">C</span>
+ <span><b>Cashify</b><small class="ph">[Designation]</small></span>
+ <span class="ft">Marketplace growth</span><span class="chev">⌄</span>
+</button>
+<div class="acc-p" id="p3"><div class="acc-in"><div class="acc-body">
+ <div class="meta-row"><span class="chip">[Joining date] — [End date]</span><span class="chip ph">[Duration]</span><span class="chip">STAR + Optimization loop</span></div>
+ <div class="story">
+  <div class="sc" style="--i:0"><span class="k">01</span><h4>The challenge</h4><p>Growing demand in a competitive refurbished-electronics marketplace across regions.</p></div>
+  <div class="sc" style="--i:1"><span class="k">02</span><h4>What I worked on</h4><p>Worked on marketplace growth with Google Ads and regional campaign optimization.</p></div>
+  <div class="sc" style="--i:2"><span class="k">03</span><h4>The impact</h4><p class="ph">Add two or three quantified results with the period and attribution once verified.</p></div>
+  <div class="sc" style="--i:3"><span class="k">04</span><h4>Go deeper</h4><p>See how this work is framed from context to outcome.</p><a href="#cases">Explore case study →</a></div>
+ </div></div></div></div></div>
+<div class="glass acc rv" style="--rd:.04s">
+<button class="acc-h" aria-expanded="false" aria-controls="p4">
+ <span class="no">04</span><span class="th"><img src="assets/singleinterface.jpg" alt="" loading="lazy" width="120" height="120"></span>
+ <span><b>SingleInterface</b><small class="ph">[Designation]</small></span>
+ <span class="ft">Enterprise automotive campaigns</span><span class="chev">⌄</span>
+</button>
+<div class="acc-p" id="p4"><div class="acc-in"><div class="acc-body">
+ <div class="meta-row"><span class="chip">[Joining date] — December 2026</span><span class="chip ph">[Duration]</span><span class="chip">STAR + Operational impact</span></div>
+ <div class="story">
+  <div class="sc" style="--i:0"><span class="k">01</span><h4>The challenge</h4><p>Running enterprise campaigns for automotive clients, where execution happens at the dealership level.</p></div>
+  <div class="sc" style="--i:1"><span class="k">02</span><h4>What I worked on</h4><p>Executed enterprise campaigns, coordinated across dealership networks and managed lead delivery.</p></div>
+  <div class="sc" style="--i:2"><span class="k">03</span><h4>The impact</h4><p class="ph">Add two or three quantified results with the period and attribution once verified.</p></div>
+  <div class="sc" style="--i:3"><span class="k">04</span><h4>Go deeper</h4><p>See how this work is framed from context to outcome.</p><a href="#cases">Explore case study →</a></div>
+ </div></div></div></div></div>
+<div class="glass acc rv" style="--rd:.04s">
+<button class="acc-h" aria-expanded="false" aria-controls="p5">
+ <span class="no">05</span><span class="th"><img src="assets/redberyl.jpg" alt="" loading="lazy" width="120" height="120"></span>
+ <span><b>Redberyl</b><small class="ph">[Designation]</small></span>
+ <span class="ft">Prospecting and sales pipeline</span><span class="chev">⌄</span>
+</button>
+<div class="acc-p" id="p5"><div class="acc-in"><div class="acc-body">
+ <div class="meta-row"><span class="chip">[Joining date] — January 2026</span><span class="chip ph">[Duration]</span><span class="chip">STAR + Sales funnel</span></div>
+ <div class="story">
+  <div class="sc" style="--i:0"><span class="k">01</span><h4>The challenge</h4><p>Building a sales pipeline through targeted prospecting.</p></div>
+  <div class="sc" style="--i:1"><span class="k">02</span><h4>What I worked on</h4><p>Prospecting, lead generation and building a sales pipeline.</p></div>
+  <div class="sc" style="--i:2"><span class="k">03</span><h4>The impact</h4><p class="ph">Add two or three quantified results with the period and attribution once verified.</p></div>
+  <div class="sc" style="--i:3"><span class="k">04</span><h4>Go deeper</h4><p>See how this work is framed from context to outcome.</p><a href="#cases">Explore case study →</a></div>
+ </div></div></div></div></div>
+<div class="glass acc rv" style="--rd:.04s">
+<button class="acc-h" aria-expanded="false" aria-controls="p6">
+ <span class="no">06</span><span class="th"><img src="assets/newagewear2.jpg" alt="" loading="lazy" width="120" height="120"></span>
+ <span><b>NewAgeWear</b><small class="ph">[Designation]</small></span>
+ <span class="ft">Founder story</span><span class="chev">⌄</span>
+</button>
+<div class="acc-p" id="p6"><div class="acc-in"><div class="acc-body">
+ <div class="meta-row"><span class="chip">[Founding date] — [End date or present]</span><span class="chip ph">[Duration]</span><span class="chip">Founder story + Build–Operate–Grow</span></div>
+ <div class="story">
+  <div class="sc" style="--i:0"><span class="k">01</span><h4>The challenge</h4><p>Building and operating a consumer-electronics business, from product and sales to distribution and revenue.</p></div>
+  <div class="sc" style="--i:1"><span class="k">02</span><h4>What I worked on</h4><p>Worked across product selection, sales, marketplaces, e-commerce, telecommerce, offline stalls and operations.</p></div>
+  <div class="sc" style="--i:2"><span class="k">03</span><h4>The impact</h4><p class="ph">Add two or three quantified results with the period and attribution once verified.</p></div>
+  <div class="sc" style="--i:3"><span class="k">04</span><h4>Go deeper</h4><p>See how this work is framed from context to outcome.</p><a href="#cases">Explore case study →</a></div>
+ </div></div></div></div></div></div>
+  </div>
+</section>
+
+<!-- 04 CASE STUDIES -->
+<section id="cases">
+  <div class="wrap">
+    <div class="sh">
+      <span class="eyebrow glass rv">04 / Selected case studies</span>
+      <h2 class="rv" data-par="0.04">From context to <span class="grad">outcome.</span></h2>
+      <p class="lead scrub">Each case study follows the same path: the context, the challenge, my approach, the execution, the outcome and what I learned.</p>
+    </div>
+    <div class="case">
+      <aside class="glass case-side rv">
+        <span class="tag">Featured · GroMo</span>
+        <h3>Turning paid media into a more efficient acquisition funnel.</h3>
+        <p class="lead" style="font-size:15px">At GroMo, I worked on customer and partner acquisition in the insurance ecosystem. My focus was on improving how campaigns attracted, qualified and converted prospects.</p>
+        <p class="note">The impact should be presented through verified changes in conversion volume, ROAS, CTR or acquisition efficiency.</p>
+      </aside>
+      <div class="case-steps">
+        <div class="glass cs rv"><span class="n">01</span><div><h4>The context</h4><p>Customer and partner acquisition in the insurance ecosystem.</p></div></div>
+        <div class="glass cs rv"><span class="n">02</span><div><h4>The challenge</h4><p>Improving how campaigns attracted, qualified and converted prospects.</p></div></div>
+        <div class="glass cs rv"><span class="n">03</span><div><h4>My approach</h4><p>Experimented with creative approaches and supported WhatsApp-led acquisition flows.</p></div></div>
+        <div class="glass cs rv"><span class="n">04</span><div><h4>The execution</h4><p>Worked across Meta and Google campaigns, creatives, audiences and funnels.</p></div></div>
+        <div class="glass cs rv"><span class="n">05</span><div><h4>The outcome</h4><p class="ph">Add baseline, final result, time period and attribution once verified.</p></div></div>
+        <div class="glass cs rv"><span class="n">06</span><div><h4>What I learned</h4><p class="ph">Add what this taught you about growth, customers or business.</p></div></div>
+      </div>
+    </div>
+    <div class="more grid g4 eq">
+      <div class="glass soon rv" style="--rd:0.00s"><span class="tag">STAR + Before–After</span><h3>AdYogi</h3><p class="ph">Case study in progress.</p></div><div class="glass soon rv" style="--rd:0.08s"><span class="tag">STAR + Optimization loop</span><h3>Cashify</h3><p class="ph">Case study in progress.</p></div><div class="glass soon rv" style="--rd:0.16s"><span class="tag">STAR + Operational impact</span><h3>SingleInterface</h3><p class="ph">Case study in progress.</p></div><div class="glass soon rv" style="--rd:0.24s"><span class="tag">STAR + Sales funnel</span><h3>Redberyl</h3><p class="ph">Case study in progress.</p></div>
     </div>
   </div>
 </section>
 
+<!-- 05 IMPACT -->
 <section id="impact">
   <div class="wrap">
-    <span class="eyebrow glass rv">04 / Impact</span>
-    <h2 class="rv">[Impact <span class="grad">heading</span>]</h2>
-    <div class="grid g3">
-      <div class="glass card rv tilt float"><div class="metric grad" data-count="0" >00</div><div><h3>[Metric label]</h3><p>[One-line context]</p></div></div>
-      <div class="glass card rv tilt float" style="--d:-1s;--rd:.08s"><div class="metric grad">00</div><div><h3>[Metric label]</h3><p>[One-line context]</p></div></div>
-      <div class="glass card rv tilt float" style="--d:-2s;--rd:.16s"><div class="metric grad">00x</div><div><h3>[Metric label]</h3><p>[One-line context]</p></div></div>
-      <div class="glass card rv tilt float" style="--d:-3s;--rd:.24s"><div class="metric grad">0x</div><div><h3>[Metric label]</h3><p>[One-line context]</p></div></div>
-      <div class="glass card rv tilt float" style="--d:-4s;--rd:.32s"><div class="metric grad">0 → 0</div><div><h3>[Metric label]</h3><p>[One-line context]</p></div></div>
-      <div class="glass card rv tilt float" style="--d:-5s;--rd:.4s"><div class="metric grad">00+</div><div><h3>[Metric label]</h3><p>[One-line context]</p></div></div>
+    <div class="sh">
+      <span class="eyebrow glass rv">05 / Impact</span>
+      <h2 class="rv" data-par="0.04">The numbers, <span class="grad">in context.</span></h2>
+      <p class="lead scrub">A quick proof layer before the detailed stories. Every figure needs a label, a period and a named source.</p>
     </div>
-    <p class="note rv">Replace placeholder figures with verified numbers and reporting periods.</p>
+    <div class="grid g4 eq">
+      <a href="#cases" class="glass card metric-card rv tilt"><div class="metric grad">₹X Cr</div><h3>Ad spend managed</h3><p>Across verified campaigns and accounts.</p><span class="go">View case study →</span></a>
+      <a href="#cases" class="glass card metric-card rv tilt" style="--rd:.08s"><div class="metric grad">X×</div><h3>ROAS achieved</h3><p>For a named campaign or brand, with period.</p><span class="go">View case study →</span></a>
+      <a href="#cases" class="glass card metric-card rv tilt" style="--rd:.16s"><div class="metric grad">X%</div><h3>Conversion growth</h3><p>Specify the comparison period and channel.</p><span class="go">View case study →</span></a>
+      <a href="#ventures" class="glass card metric-card rv tilt" style="--rd:.24s"><div class="metric grad">₹X L</div><h3>Business revenue</h3><p>Revenue generated by NewAgeWear over a stated period.</p><span class="go">See the venture →</span></a>
+    </div>
+    <p class="note rv">Placeholders (X) are waiting for verified figures. Business revenue is not the same as revenue generated by paid advertising.</p>
   </div>
 </section>
 
+<!-- 06 CAPABILITIES -->
+<section id="capabilities">
+  <div class="wrap">
+    <div class="sh">
+      <span class="eyebrow glass rv">06 / What I bring to the table</span>
+      <h2 class="rv" data-par="0.04">I don’t just launch campaigns. <span class="grad">I look at the entire journey.</span></h2>
+      <p class="lead scrub">From identifying the audience and developing the creative angle to optimizing the funnel and measuring the quality of leads, I focus on understanding what moves the business forward.</p>
+    </div>
+    <div class="grid g3 eq"><div class="glass card cap rv tilt" style="--rd:0.00s"><div class="ico ">↗</div><h3>Paid acquisition</h3><p>Meta Ads, Google Ads, Search, Performance Max and campaign optimization.</p><div class="chips"><span class="chip">Meta Ads</span><span class="chip">Google Ads</span><span class="chip">Search</span><span class="chip">Performance Max</span></div></div><div class="glass card cap rv tilt" style="--rd:0.08s"><div class="ico y">⌁</div><h3>Funnel building</h3><p>Landing pages, lead forms, Click-to-WhatsApp and conversion journeys.</p><div class="chips"><span class="chip">Landing pages</span><span class="chip">Lead forms</span><span class="chip">Click-to-WhatsApp</span></div></div><div class="glass card cap rv tilt" style="--rd:0.16s"><div class="ico g">✦</div><h3>Creative strategy</h3><p>Hooks, creative testing, ad angles and performance-led iteration.</p><div class="chips"><span class="chip">Hooks</span><span class="chip">Creative testing</span><span class="chip">Ad angles</span></div></div><div class="glass card cap rv tilt" style="--rd:0.00s"><div class="ico r">◔</div><h3>Performance analytics</h3><p>ROAS, CAC, CPL, CTR, conversion rates and campaign diagnostics.</p><div class="chips"><span class="chip">ROAS</span><span class="chip">CAC</span><span class="chip">CPL</span><span class="chip">CTR</span></div></div><div class="glass card cap rv tilt" style="--rd:0.08s"><div class="ico ">⚙</div><h3>Growth operations</h3><p>CRM workflows, lead delivery, coordination and automation.</p><div class="chips"><span class="chip">CRM workflows</span><span class="chip">Lead delivery</span><span class="chip">Automation</span></div></div><div class="glass card cap rv tilt" style="--rd:0.16s"><div class="ico y">◆</div><h3>Business execution</h3><p>Sales, distribution, operations, customer understanding and ownership.</p><div class="chips"><span class="chip">Sales</span><span class="chip">Distribution</span><span class="chip">Operations</span></div></div></div>
+  </div>
+</section>
+
+<!-- 07 VENTURES -->
 <section id="ventures">
   <div class="wrap">
-    <span class="eyebrow glass rv">05 / Ventures</span>
-    <h2 class="rv">[Ventures <span class="grad">heading</span>]</h2>
-    <div class="grid g2">
-      <article class="glass venture rv tilt float"><div class="v-img" data-par="0.06"><img src="assets/newagewear.jpg" alt="NewAgeWear" loading="lazy"></div><div class="tag">[Tag line]</div><h3>NewAgeWear</h3><p class="lead">[Venture description]</p></article>
-      <article class="glass venture rv tilt float" style="--d:-3.5s;--rd:.15s"><div class="v-img" data-par="-0.06"><img src="assets/xads.jpg" alt="XADS" loading="lazy"></div><div class="tag">[Tag line]</div><h3>XADS</h3><p class="lead">[Venture description]</p></article>
+    <div class="sh">
+      <span class="eyebrow glass rv">07 / Ventures</span>
+      <h2 class="rv" data-par="0.04">Build. Validate. <span class="grad">Learn.</span></h2>
     </div>
+
+    <article class="glass venture rv">
+      <div class="venture-l">
+        <div class="media" style="--ar:16/10"><img src="assets/newagewear.jpg" alt="NewAgeWear" loading="lazy" width="1400" height="646" data-par="0.05"></div>
+        <span class="tag">Main founder case study · <span class="ph">[Active / paused / completed]</span></span>
+        <h3>NewAgeWear</h3>
+        <p class="lead" style="font-size:16px">Building a business taught me what marketing numbers don’t always show.</p>
+      </div>
+      <div class="vstages">
+        <div class="vs"><span class="tag">The idea</span><p>Build and sell consumer electronics through multiple channels.</p></div>
+        <div class="vs"><span class="tag">The execution</span><p>Worked across product selection, sales, marketplaces, e-commerce, telecommerce, offline stalls and operations.</p></div>
+        <div class="vs"><span class="tag">The business outcome</span><p class="ph">Present verified revenue, investment, repayment and team-size figures with the relevant time period.</p></div>
+        <div class="vs"><span class="tag">The takeaway</span><p>Marketing is only one part of growth. Distribution, pricing, customer experience and operations matter just as much.</p></div>
+      </div>
+    </article>
+
+    <article class="glass venture rv">
+      <div class="venture-l">
+        <div class="media" style="--ar:16/10"><img src="assets/xads.jpg" alt="Xads" loading="lazy" width="1280" height="960" data-par="-0.05"></div>
+        <span class="tag">Startup validation story · <span class="ph">[Active / paused / completed]</span></span>
+        <h3>Xads</h3>
+        <p class="lead" style="font-size:16px">Exploring a more accessible way to buy outdoor advertising.</p>
+      </div>
+      <div class="vstages">
+        <div class="vs"><span class="tag">The problem</span><p>OOH advertising can be fragmented and difficult for smaller businesses to navigate.</p></div>
+        <div class="vs"><span class="tag">The hypothesis</span><p>An aggregator could make media inventory more accessible to MSMEs.</p></div>
+        <div class="vs"><span class="tag">The validation</span><p>Engaged with MSMEs, media owners and OOH industry stakeholders to test the idea.</p></div>
+        <div class="vs"><span class="tag">The learning</span><p>Market validation is not about proving your idea right. It is about finding out whether the market actually needs it.</p></div>
+      </div>
+    </article>
   </div>
 </section>
 
+<!-- 08 INDUSTRIES -->
 <section id="industries">
   <div class="wrap">
-    <span class="eyebrow glass rv">06 / Industry exposure</span>
-    <h2 class="rv">[Industry <span class="grad">heading</span>]</h2>
+    <div class="sh">
+      <span class="eyebrow glass rv">08 / Industry exposure</span>
+      <h2 class="rv" data-par="0.04">The same playbook <span class="grad">rarely works everywhere.</span></h2>
+      <p class="lead scrub">Different industries have different customers, buying journeys and growth constraints. Working across these environments has taught me that the same marketing playbook rarely works everywhere.</p>
+    </div>
+    <div class="grid g3 eq"><div class="glass card ind rv tilt" style="--rd:0.00s"><span class="tag">E-commerce / D2C</span><h3>Product discovery, ROAS, creative performance and repeat purchase.</h3><span class="link">See: AdYogi · NewAgeWear →</span></div><div class="glass card ind rv tilt" style="--rd:0.08s"><span class="tag">Fintech / Insurance</span><h3>Lead acquisition, trust, qualification and conversion funnels.</h3><span class="link">See: GroMo →</span></div><div class="glass card ind rv tilt" style="--rd:0.16s"><span class="tag">Refurbished electronics</span><h3>Demand generation, product consideration and marketplace competition.</h3><span class="link">See: Cashify →</span></div><div class="glass card ind rv tilt" style="--rd:0.00s"><span class="tag">Automotive</span><h3>Dealer-level execution, local lead generation and enterprise coordination.</h3><p>Client exposure via SingleInterface.</p><span class="link">See: SingleInterface →</span></div><div class="glass card ind rv tilt" style="--rd:0.08s"><span class="tag">OOH / DOOH</span><h3>Media discovery, fragmented supply and MSME accessibility.</h3><span class="link">See: Xads →</span></div><div class="glass card ind rv tilt" style="--rd:0.16s"><span class="tag">Luxury services</span><h3>Targeted prospecting, lead quality and relationship-led selling.</h3><span class="link">See: Redberyl →</span></div></div>
+    <p class="note rv">Škoda and Ajmal are client exposure through SingleInterface, not employers.</p>
   </div>
-  <div class="marquee rv" aria-label="Industries">
-    <div class="track">
-      <span class="glass chip">[Industry 1]</span><span class="glass chip">[Industry 2]</span><span class="glass chip">[Industry 3]</span><span class="glass chip">[Industry 4]</span><span class="glass chip">[Industry 5]</span><span class="glass chip">[Industry 6]</span><span class="glass chip">[Industry 7]</span>
-      <span class="glass chip" aria-hidden="true">[Industry 1]</span><span class="glass chip" aria-hidden="true">[Industry 2]</span><span class="glass chip" aria-hidden="true">[Industry 3]</span><span class="glass chip" aria-hidden="true">[Industry 4]</span><span class="glass chip" aria-hidden="true">[Industry 5]</span><span class="glass chip" aria-hidden="true">[Industry 6]</span><span class="glass chip" aria-hidden="true">[Industry 7]</span>
+</section>
+
+<!-- 09 BEYOND -->
+<section id="beyond">
+  <div class="wrap">
+    <div class="sh">
+      <span class="eyebrow glass rv">09 / Beyond the work</span>
+      <h2 class="rv" data-par="0.04">Curiosity doesn’t end <span class="grad">when the workday does.</span></h2>
+      <p class="lead scrub">I’m naturally drawn to understanding how businesses work, why customers make decisions and how new ideas can become real products. Whether it’s exploring a startup idea, experimenting with a new tool or learning from people building in different industries, I enjoy staying close to the process of building.</p>
     </div>
   </div>
-  <div class="wrap"><p class="lead rv" style="margin-top:40px">[Paragraph on ventures, professional environments and brand campaigns.]</p></div>
+  <div class="gal" id="gal"><figure class="glass shot tilt"><div class="media" style="--op:center 25%"><img src="assets/redberyl.jpg" alt="Redberyl" loading="lazy" width="900" height="1125"></div><p>Redberyl</p></figure><figure class="glass shot tilt"><div class="media" style="--op:center 30%"><img src="assets/singleinterface.jpg" alt="SingleInterface" loading="lazy" width="900" height="1125"></div><p>SingleInterface</p></figure><figure class="glass shot tilt"><div class="media" style="--op:center"><img src="assets/bits.jpg" alt="BITS Pilani" loading="lazy" width="900" height="1125"></div><p>BITS Pilani</p></figure><figure class="glass shot tilt"><div class="media" style="--op:center"><img src="assets/xads.jpg" alt="Xads" loading="lazy" width="900" height="1125"></div><p>Xads</p></figure><figure class="glass shot tilt"><div class="media" style="--op:center"><img src="assets/gromo.jpg" alt="GroMo" loading="lazy" width="900" height="1125"></div><p>GroMo</p></figure><figure class="glass shot tilt"><div class="media" style="--op:center 20%"><img src="assets/newagewear2.jpg" alt="NewAgeWear" loading="lazy" width="900" height="1125"></div><p>NewAgeWear</p></figure></div>
+  <div class="wrap"><div class="gnav"><button id="gprev" aria-label="Previous">←</button><button id="gnext" aria-label="Next">→</button></div></div>
 </section>
 
-<section id="moments">
-  <div class="wrap">
-    <span class="eyebrow glass rv">Moments</span>
-    <h2 class="rv">Beyond the <span class="grad">work</span></h2>
-    <div class="gnav rv"><button id="gprev" aria-label="Previous">←</button><button id="gnext" aria-label="Next">→</button></div>
-  </div>
-  <div class="gal" id="gal">
-    <figure class="glass shot tilt"><img src="assets/hitesh.jpg" alt="Playing chess" loading="lazy"><p>Chess</p></figure>
-    <figure class="glass shot tilt"><img src="assets/bits.jpg" alt="BITS Pilani" loading="lazy" style="aspect-ratio:4/3"><p>BITS Pilani</p></figure>
-    <figure class="glass shot tilt"><img src="assets/xads.jpg" alt="IIT Delhi" loading="lazy" style="aspect-ratio:4/3"><p>IIT Delhi</p></figure>
-    <figure class="glass shot tilt"><img src="assets/singleinterface.jpg" alt="SingleInterface" loading="lazy"><p>SingleInterface</p></figure>
-    <figure class="glass shot tilt"><img src="assets/redberyl.jpg" alt="Redberyl" loading="lazy"><p>Redberyl</p></figure>
-    <figure class="glass shot tilt"><img src="assets/gromo.jpg" alt="GroMo" loading="lazy" style="aspect-ratio:4/3"><p>GroMo</p></figure>
-  </div>
-</section>
-
+<!-- 10 CONTACT -->
 <section id="contact">
   <div class="wrap">
     <div class="glass contact rv">
-      <span class="eyebrow glass">07 / Contact</span>
-      <div class="big">Let’s build<br><span class="grad">something big.</span></div>
-      <p class="lead" style="margin:0 auto 28px">[Short invitation to get in touch.]</p>
+      <span class="eyebrow glass">10 / Contact</span>
+      <h2>Looking for someone who thinks <span class="grad">beyond the campaign?</span></h2>
+      <p class="lead scrub">I enjoy working with ambitious founders and teams who want to build, experiment and scale.</p>
+      <p class="lead scrub">If you’re solving a challenging growth problem or looking for someone who takes ownership beyond execution, let’s talk.</p>
+      <div class="big grad">Let’s build something meaningful.</div>
       <div class="links">
-        <a class="glass" href="mailto:">Email</a>
-        <a class="glass" href="#">LinkedIn</a>
-        <a class="glass" href="#">Download resume</a>
+        <a class="btn p" href="mailto:">Email me</a>
+        <a class="btn s" href="#">Connect on LinkedIn</a>
+        <a class="btn s" href="#">Download resume</a>
       </div>
     </div>
   </div>
 </section>
 
-<footer><span>© <span id="yr"></span> Hitesh Kalwani · India</span><span>Growth · Marketing · Operations</span></footer>
+<footer><span>© <span id="yr"></span> Hitesh Kalwani · India</span><span>Performance marketing with a founder’s mindset</span></footer>
 
 <script>
 (()=>{
   const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
   const fine=matchMedia('(hover:hover) and (pointer:fine)').matches;
+  const $=(s,r=document)=>[...r.querySelectorAll(s)];
   document.getElementById('yr').textContent=new Date().getFullYear();
 
-  /* reveal */
-  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12,rootMargin:'0px 0px -6% 0px'});
-  document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+  /* split body text into words for scroll-scrubbed reveal */
+  const scrubs=$('.scrub').map(el=>{
+    const walk=n=>{[...n.childNodes].forEach(c=>{
+      if(c.nodeType===3){
+        const f=document.createDocumentFragment();
+        c.textContent.split(/(\s+)/).forEach(t=>{ if(!t)return;
+          if(/^\s+$/.test(t)){f.appendChild(document.createTextNode(' '));return}
+          const s=document.createElement('span');s.className='w';s.textContent=t;f.appendChild(s)});
+        c.replaceWith(f);
+      }else if(c.nodeType===1)walk(c)})};
+    walk(el);return {el,words:$('.w',el)};
+  });
 
-  /* scroll parallax */
-  const speeds=[...document.querySelectorAll('[data-speed]')];
-  const lines=[...document.querySelectorAll('[data-hx]')];
-  const pars=[...document.querySelectorAll('[data-par]')];
+  /* reveal */
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1,rootMargin:'0px 0px -6% 0px'});
+  $('.rv').forEach(el=>io.observe(el));
+
+  /* accordion */
+  const accs=$('.acc');
+  const setOpen=(a,open)=>{a.classList.toggle('open',open);a.querySelector('.acc-h').setAttribute('aria-expanded',open)};
+  accs.forEach(a=>a.querySelector('.acc-h').addEventListener('click',()=>{
+    const was=a.classList.contains('open');
+    accs.forEach(x=>setOpen(x,false));
+    if(!was){setOpen(a,true);setTimeout(()=>{const r=a.getBoundingClientRect();if(r.top<90||r.top>innerHeight*.5)scrollBy({top:r.top-110,behavior:'smooth'})},120)}
+  }));
+  if(accs[0])setOpen(accs[0],true);
+
+  /* mobile menu */
+  const burger=document.getElementById('burger'),mnav=document.getElementById('mnav');
+  burger.addEventListener('click',()=>{const o=mnav.classList.toggle('open');burger.setAttribute('aria-expanded',o)});
+  $('a',mnav).forEach(a=>a.addEventListener('click',()=>mnav.classList.remove('open')));
+
+  /* parallax + scrub frame loop */
+  const speeds=$('[data-speed]'),lines=$('[data-hx]'),pars=$('[data-par]');
   const bar=document.getElementById('progress');
-  const links=[...document.querySelectorAll('.nav a.l')];
-  const secs=links.map(a=>document.querySelector(a.getAttribute('href')));
+  const links=$('.nav a.l'),secs=links.map(a=>document.querySelector(a.getAttribute('href')));
   let mx=0,my=0,tx=0,ty=0,ticking=false;
+  const clamp=(v,a=0,b=1)=>Math.min(b,Math.max(a,v));
 
   function frame(){
     ticking=false;
     const y=scrollY,h=innerHeight,max=document.documentElement.scrollHeight-h;
     bar.style.transform=`scaleX(${max>0?y/max:0})`;
     if(!reduce){
-      speeds.forEach(el=>{
-        const s=+el.dataset.speed,r=+el.dataset.rot||0;
-        el.style.transform=`translate3d(${mx*s*60}px,${-y*s+my*s*60}px,0) rotate(${y*r/1000}deg)`;
-      });
-      lines.forEach(el=>{el.style.transform=`translate3d(${y*el.dataset.hx*1.6}px,${y*-.05}px,0)`});
+      speeds.forEach(el=>{const s=+el.dataset.speed,r=+el.dataset.rot||0;
+        el.style.transform=`translate3d(${mx*s*60}px,${-y*s+my*s*60}px,0) rotate(${y*r/1000}deg)`});
+      lines.forEach(el=>{el.style.transform=`translate3d(${Math.min(y,h)*el.dataset.hx*1.6}px,${Math.min(y,h)*-.05}px,0)`});
       pars.forEach(el=>{
-        const r=el.getBoundingClientRect(),c=(r.top+r.height/2-h/2);
-        el.style.transform=`translateY(${c*el.dataset.par*-1}px) scale(1.04)`;
+        const r=el.getBoundingClientRect();if(r.bottom<-200||r.top>h+200)return;
+        const c=r.top+r.height/2-h/2;
+        if(el.tagName==='IMG')el.style.transform=`translate3d(0,${c*el.dataset.par*-1}px,0) scale(1.14)`;
+        else el.style.translate=`0 ${c*el.dataset.par*-1}px`;
+      });
+      scrubs.forEach(({el,words})=>{
+        const r=el.getBoundingClientRect();if(r.bottom<0||r.top>h)return;
+        const start=h*.92,end=h*.38,p=clamp((start-r.top)/(start-end)),n=words.length;
+        words.forEach((w,i)=>{w.style.opacity=(.16+.84*clamp((p*(n+4)-i)/4)).toFixed(2)});
       });
     }
     let cur=-1;secs.forEach((s,i)=>{if(s&&s.getBoundingClientRect().top<h*.45)cur=i});
@@ -372,34 +670,23 @@ footer{padding:32px var(--pad) 48px;display:flex;justify-content:space-between;g
   const req=()=>{if(!ticking){ticking=true;requestAnimationFrame(frame)}};
   addEventListener('scroll',req,{passive:true});addEventListener('resize',req);frame();
 
-  /* mouse parallax (desktop only) */
+  /* pointer parallax, tilt, spotlight (desktop) */
+  const ease=()=>{mx+=(tx-mx)*.06;my+=(ty-my)*.06;req();requestAnimationFrame(ease)};
   if(fine&&!reduce){
-    addEventListener('pointermove',e=>{
-      tx=e.clientX/innerWidth-.5;ty=e.clientY/innerHeight-.5;
-    },{passive:true});
-    (function ease(){mx+=(tx-mx)*.06;my+=(ty-my)*.06;req();requestAnimationFrame(ease)})();
-
-    /* 3D tilt + glass spotlight */
-    document.querySelectorAll('.tilt').forEach(el=>{
-      el.addEventListener('pointermove',e=>{
-        const r=el.getBoundingClientRect(),px=(e.clientX-r.left)/r.width,py=(e.clientY-r.top)/r.height;
-        el.style.setProperty('--mx',px*100+'%');el.style.setProperty('--my',py*100+'%');
-        el.style.transform=`perspective(900px) rotateX(${(.5-py)*9}deg) rotateY(${(px-.5)*11}deg) translateZ(8px)`;
-      });
+    addEventListener('pointermove',e=>{tx=e.clientX/innerWidth-.5;ty=e.clientY/innerHeight-.5},{passive:true});ease();
+    $('.tilt').forEach(el=>{
+      el.addEventListener('pointermove',e=>{const r=el.getBoundingClientRect(),px=(e.clientX-r.left)/r.width,py=(e.clientY-r.top)/r.height;
+        el.style.transform=`perspective(900px) rotateX(${(.5-py)*7}deg) rotateY(${(px-.5)*9}deg)`});
       el.addEventListener('pointerleave',()=>{el.style.transform=''});
     });
-    document.querySelectorAll('.glass').forEach(el=>el.addEventListener('pointermove',e=>{
-      const r=el.getBoundingClientRect();
-      el.style.setProperty('--mx',(e.clientX-r.left)+'px');el.style.setProperty('--my',(e.clientY-r.top)+'px');
-    }));
+    $('.glass').forEach(el=>el.addEventListener('pointermove',e=>{const r=el.getBoundingClientRect();
+      el.style.setProperty('--mx',(e.clientX-r.left)+'px');el.style.setProperty('--my',(e.clientY-r.top)+'px')}));
   }else if(!reduce&&window.DeviceOrientationEvent&&innerWidth<1024){
-    /* subtle gyro parallax on touch devices where permitted */
-    addEventListener('deviceorientation',e=>{
-      if(e.gamma==null)return;
-      tx=Math.max(-.5,Math.min(.5,e.gamma/60));ty=Math.max(-.5,Math.min(.5,(e.beta-45)/90));
-    });
-    (function ease(){mx+=(tx-mx)*.06;my+=(ty-my)*.06;req();requestAnimationFrame(ease)})();
+    addEventListener('deviceorientation',e=>{if(e.gamma==null)return;
+      tx=clamp(e.gamma/60,-.5,.5);ty=clamp((e.beta-45)/90,-.5,.5)});ease();
   }
+
+  /* gallery buttons */
   const g=document.getElementById('gal');
   document.getElementById('gprev').onclick=()=>g.scrollBy({left:-g.clientWidth*.6,behavior:'smooth'});
   document.getElementById('gnext').onclick=()=>g.scrollBy({left:g.clientWidth*.6,behavior:'smooth'});
