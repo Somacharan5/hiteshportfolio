@@ -3,3 +3,5 @@ assets/Photos/
 .vercel
 *.docx
 /*.pdf
+!assets/Hitesh_Kalwani_Resume.docx
+!assets/Hitesh_Kalwani_Resume.pdf
